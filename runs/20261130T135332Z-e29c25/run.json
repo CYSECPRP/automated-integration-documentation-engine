@@ -1,0 +1,23 @@
+{
+  "actor": "github-actions[bot]",
+  "audit_genesis": "73b7b54ca100a1ba60706eeb5acca9aa9ff53caef2c60e449ba1be8d3ffcf284",
+  "collection_errors": [],
+  "config_digest": "2d7dfe81fb8b78e0e90e12d8d058b337d3fe3673aa5503efdda9ccb2072ff212",
+  "counts": {
+    "fail": 2,
+    "not_assessed": 6,
+    "pass": 12
+  },
+  "engine_version": "0.1.0",
+  "finished_at": "2026-11-30T13:53:35.645907Z",
+  "name": "CYSECPRP public repositories",
+  "plan_digest": "f12baa7addfeec711b4651cef56dca6848e14eab40064fc8cc488762b7827d7c",
+  "policy_count": 17,
+  "resource_count": 2,
+  "run_id": "20261130T135332Z-e29c25",
+  "started_at": "2026-11-30T13:53:32.071791Z",
+  "targets": [
+    "github:CYSECPRP/automated-integration-documentation-engine",
+    "github:CYSECPRP/cysecprp.github.io"
+  ]
+}
